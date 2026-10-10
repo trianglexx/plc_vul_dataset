@@ -1,0 +1,7 @@
+{
+  "release_name": "PLCVul-Processed-1553",
+  "records": 1553,
+  "data_file": "PLCVul.jsonl",
+  "sha256": "12e1edd8d883d141015e67c85c4dfeb3ab96b30ac9e87c6770bdb950f0e7dd55",
+  "source_snapshot": "/home/lzx/plc_vul/final_dataset/final_dataset/PLCVul.jsonl"
+}
